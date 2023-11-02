@@ -9,3 +9,6 @@
 ## Tijdlijn
 **Denk na over hoe je die gewenste situatie kan bereiken.**
 ![WhatsApp Image 2023-11-02 at 15 28 17](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/52187ff7-2641-4ba1-98cb-23b4364164e3)
+
+## Praatplaat
+
