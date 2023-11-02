@@ -11,4 +11,5 @@
 ![WhatsApp Image 2023-11-02 at 15 28 17](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/52187ff7-2641-4ba1-98cb-23b4364164e3)
 
 ## Praatplaat
+![WhatsApp Image 2023-11-03 at 00 17 56](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/a008ee22-f54d-46f3-980d-690f4d5d1eb6)
 
