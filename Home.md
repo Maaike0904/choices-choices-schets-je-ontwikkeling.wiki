@@ -13,9 +13,9 @@ Over een jaar zie ik mezelf bij een leuk bedrijf werken als schakel tussen het f
 ![WhatsApp Image 2023-11-02 at 15 28 17](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/52187ff7-2641-4ba1-98cb-23b4364164e3)
 Aan de hand van wat ik wil bereiken en wat er allemaal nog gaat komen heb ik een tijdlijn gemaakt met de skills die ik nodig heb. 
 
+### Feedback
+Maak duo's en kijk samen naar elkaars tijdlijn. Brainstorm gezamenlijk over welke stageplek of andere invulling van de vrije ruimte èn wat voor meesterproef zou passen bij de leerdoelen die net zijn opgesteld.
+
 ## Praatplaat
 ![WhatsApp Image 2023-11-03 at 00 17 56](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/a008ee22-f54d-46f3-980d-690f4d5d1eb6)
 Aan de hand van de tijdlijn heb ik een praatplaat gemaakt. Deze symboliseert de route die ik moet afleggen om de rivier over te steken. Zo zou ik mijn diploma in ontvangst kunnen nemen. Ik kan over de lelieblaadjes naar de overkant. Deze blaadjes zijn de veilige onderwerpen waar ik me comfortabel in voel. Onderweg kom ik ook nog wat obstakels tegen (de krokodillen) waar ik nog meer over wil leren, maar wat ik voor nu nog wel eng vind om in losgelaten te worden. 
-
-## Feedback 
-
