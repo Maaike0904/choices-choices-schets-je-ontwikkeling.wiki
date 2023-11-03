@@ -4,7 +4,7 @@
 Ik heb aantekeneningen bij het spinnenwebdiagram gemaakt om meer een overzicht te krijgen over wat ik op welk gebied nog moet doen.
 
 ## Over een jaar
-<br>**Maak een tekening van jezelf over precies één jaar, dus op 30 oktober 2024.** Hoe ziet jouw gewenste situatie er dan uit? Denk na over wat je het liefst zou willen maar wees wel enigszins realistisch. Probeer de sitiatie zo concreet mogelijk te tekenen dus laat zien waar je dan bent (omgeving) en in wat voor rol/functie. Wat denk, voel en doe je op dat moment?
+**Maak een tekening van jezelf over precies één jaar, dus op 30 oktober 2024.** Hoe ziet jouw gewenste situatie er dan uit? Denk na over wat je het liefst zou willen maar wees wel enigszins realistisch. Probeer de sitiatie zo concreet mogelijk te tekenen dus laat zien waar je dan bent (omgeving) en in wat voor rol/functie. Wat denk, voel en doe je op dat moment?
 <br>![WhatsApp Image 2023-11-02 at 14 42 49](https://github.com/Maaike0904/choices-choices-schets-je-ontwikkeling/assets/112861144/7d5a21ae-ed37-4202-9bb5-8d11308200d9)
 Over een jaar zie ik mezelf bij een leuk bedrijf werken als schakel tussen het front-end team en het ontwerp team. Het lijkt me dus leuk om dit te combineren.
 
